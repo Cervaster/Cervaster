@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Cesar Lopez 👋
 
-<!--
-**Cervaster/Cervaster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Unity Developer | C# | Game Development
 
-Here are some ideas to get you started:
+I'm a junior game developer focused on Unity and C#, with an interest in gameplay programming and interactive experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy creating games, developing gameplay mechanics and learning new technologies through personal projects.
+
+## 🎮 Game Development
+
+**Unity**
+**C#**
+**2D Game Development**
+**3D Game Development**
+**Gameplay Programming**
+**Blender**
+
+## 🚀 Featured Projects
+
+### 🎮 2D Platformer
+
+A 2D platformer developed with Unity and C#.
+
+[View Project](https://github.com/Cervaster/Plataformer2D) · [Play on itch.io](https://cerverus.itch.io/2dplatformer)
+
+### 🧱 Arkanoid
+
+A classic brick breaker game developed with Unity and C#.
+
+[View Project](https://github.com/Cervaster/Arkanoid)
+
+## 🌐 Portfolio
+
+[View my portfolio](https://sites.google.com/view/cesar-lopezs/home)
+
+## 📫 Contact
+
+I'm currently looking for opportunities as a Junior Unity Developer.
+
+[LinkedIn] · [Portfolio] · [GitHub]
