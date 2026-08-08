@@ -37,4 +37,4 @@ A classic brick breaker game developed with Unity and C#.
 
 I'm currently looking for opportunities as a Junior Unity Developer.
 
-[LinkedIn](www.linkedin.com/in/cesar-lopezs) · [Portfolio](https://sites.google.com/view/cesar-lopezs/home)
+[LinkedIn](https://www.linkedin.com/in/cesar-lopezs/) · [Portfolio](https://sites.google.com/view/cesar-lopezs/home)
